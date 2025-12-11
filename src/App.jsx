@@ -22,7 +22,7 @@ const App = () => {
 
   useEffect(() => {
     const intervals = setInterval(() => {
-      setTime(new Date().toLocaleTimeString());
+      setTime(new Date().toLocaleString());
     }, 1000);
 
     return () => clearInterval(intervals);
